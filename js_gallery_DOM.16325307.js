@@ -1,0 +1,2 @@
+"use strict";var largeImg=document.getElementById("largeImg"),thumbs=document.getElementById("thumbs");thumbs.addEventListener("click",function(t){t.preventDefault();var e=null;if("IMG"===t.target.tagName&&(e=t.target.closest("a")),"A"===t.target.tagName&&(e=t.target),e){var a=e.getAttribute("href"),r=e.getAttribute("title");largeImg.src=new URL(a,document.baseURI).href,largeImg.alt=r}});
+//# sourceMappingURL=js_gallery_DOM.16325307.js.map
